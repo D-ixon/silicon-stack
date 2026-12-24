@@ -10,7 +10,7 @@ int check_battery(uint8_t level);
 int main(void) {
 
     unsigned int input;
-
+    
     printf("Enter battery percentage: ");
 
     if (scanf("%u", &input) != 1 || input > 100) {
